@@ -1,16 +1,18 @@
 <h2><strong>AUTISM OVERFLOW</strong></h2>
 <h3><strong>vibe coding a game framework</strong></h3>
 <h4>
+	the framework might go public once its actually usable.<br>
+	that doesnt change the fact that its AI generated...<br><br>
 	<details><summary><strong>PRIMARY GAME IDEA</strong> (paused)</summary><blockquote>
 		<strong>genre</strong>: <kbd>sandbox</kbd> <kbd>2d</kbd> <kbd>top-down</kbd> <kbd>survival</kbd> <kbd>multiplayer</kbd><br>
-		<strong>inspiration</strong>: <kbd>Mindustry</kbd> <kbd>Terraria</kbd> <kbd>Minecraft</kbd> <kbd>Rust</kbd><br>
+		<strong>inspiration</strong>: <kbd>Mindustry</kbd> <kbd>Terraria</kbd> <kbd>SS14 - Frontier</kbd> <kbd>Space Engineers</kbd> <kbd>Minecraft</kbd> <kbd>Rust</kbd><br>
 		<strong>idea</strong>: <kbd>nested dynamic tilemaps</kbd> still idea phase, GDD exists.. in my head<br>
-	</blockquote></details><br>
+	</blockquote></details>
 	<details><summary><strong>SECONDARY GAME IDEA</strong> (active)</summary><blockquote>
 		<strong>genre</strong>: <kbd>roguelike</kbd> <kbd>2d</kbd> <kbd>top-down</kbd><br>
 		<strong>inspiration</strong>: <kbd>Backpack Battles</kbd> <kbd>Noita</kbd><br>
 		<strong>idea</strong>: <kbd>projectile factory</kbd> GDD exists.. in my head.. not really.. need game designers<br>
-	</blockquote></details><br>
+	</blockquote></details>
 	making prototypes on the way there, currently looking into replayability using ECS events ("onhit", "onkill", "onattack"...).<br>
 </h4>
 
@@ -70,7 +72,6 @@
 		🌕 Git - Github<br>
 		🌕 Cmake<br>
 		🌕 Emscripten - WASM<br>
-		🌕 python codegen<br>
 		🌑 Tracy profiler<br>
 	</blockquote></details>
 	<details><summary><strong>engine architecture</strong></summary><blockquote>
@@ -123,7 +124,7 @@
 		<br><br>
 		🌗 NO CODEGEN ALLOWED! enough codegen for life hopefully :D ..except for atlas coordinate generation, msdf-atlas-gen for fonts and Sokol-shdc<br>
 	</blockquote></details>
-	<details><summary><strong>procgen</strong></summary><blockquote>
+	<details><summary><strong>procedural 2D world generation</strong></summary><blockquote>
 		🌕 rectangular structures with pathways<br>
 		🌕 noise (perlin, simplex...)<br>
 		🌕 cellular rooms<br>
@@ -132,7 +133,7 @@
 		🌕 realtime simulated generation with branching - "biome brush" entities<br>
 		🌑 cave carving<br>
 	</blockquote></details>
-	<details><summary><strong>editor</strong></summary><blockquote>
+	<details><summary><strong>editor (not anymore)</strong></summary><blockquote>
 		live preview simulated editor for: <kbd>graphics</kbd> <kbd>audio</kbd> <kbd>entity</kbd> <kbd>code</kbd><br>
 		🌕 shaders<br>
 		🌕 ecs<br>
@@ -165,7 +166,7 @@
 		🌕 spectral synthesis<br>
 		🌕 digital signal processing<br>
 		🌕 DSP editor<br>
-		🌕 spatial audio (stereo)<br>
+		🌕 2D spatial audio (stereo)<br>
 	</blockquote></details>
 	<details><summary><strong>language</strong></summary><blockquote>
 		🌕 C#, JavaScript, HLSL, C, Rust, Lua<br>
@@ -176,8 +177,8 @@
 	<details><summary><strong>llm coding</strong></summary><blockquote>
 		🌕 gpt (browser), gemini (browser), gemini cli (decent amount of time until nerfed), cursor (barely tried), claude (barely tried)<br>
 		🌕 local models: qwen coder, gemma. using: ollama, aider, LM studio, roocode - not enough VRAM and RAM for it to be smart enough<br>
-		🌗 Codex plus: currently planning with GPT6 Sol and implementing with GPT6 Luna<br>
-		secret AI opinion: i believe its extremely powerful, but using it correctly is difficult, using it incorrectly can cause serious issues, so basically the same as C++ and GPU programming :)<br>AI is what made me realize the importance of technical debt<br>
+		🌗 Codex plus: GPT6 Sol<br>
+		secret AI opinion: i believe its extremely powerful, but using it correctly is difficult, using it incorrectly can cause serious issues<br>AI is what made me realize the importance of technical debt<br>
 	</blockquote></details>
 </blockquote></details>
 
@@ -187,9 +188,8 @@
 	career: <kbd>CEO @ unemployed</kbd><br>
 	job experience: <kbd>0</kbd> in total less than a year<br>
 	education: <kbd>graduation</kbd> worthless nowadays<br>
-	first touched C: <kbd>3 years ago</kbd> thats when i believe a software developer is born :)<br>
 	personal info: <kbd>sold</kbd><br>
 	if you got this far, DM me the word "frog" on discord :)<br>
 </blockquote></details>
-progress updated: <strong>November 24, 2026</strong><br>
+progress updated: <strong>December 17, 2026</strong><br>
 discord: <strong>pyroxdd</strong>
