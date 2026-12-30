@@ -5,12 +5,12 @@
 	that doesnt change the fact that its AI generated...<br><br>
 	<details><summary><strong>PRIMARY GAME IDEA</strong> (paused)</summary><blockquote>
 		<strong>genre</strong>: <kbd>sandbox</kbd> <kbd>2d</kbd> <kbd>top-down</kbd> <kbd>survival</kbd> <kbd>multiplayer</kbd><br>
-		<strong>inspiration</strong>: <kbd>Mindustry</kbd> <kbd>Terraria</kbd> <kbd>SS14 - Frontier</kbd> <kbd>Space Engineers</kbd> <kbd>Minecraft</kbd> <kbd>Rust</kbd><br>
+		<strong>inspiration</strong>: <kbd>Mindustry</kbd> <kbd>Terraria</kbd> <kbd>SS14 - Frontier</kbd> <kbd>Space Engineers</kbd> <kbd>Minecraft</kbd> <kbd>Rust</kbd> <kbd>Devast.io</kbd><br>
 		<strong>idea</strong>: <kbd>nested dynamic tilemaps</kbd> still idea phase, GDD exists.. in my head<br>
 	</blockquote></details>
 	<details><summary><strong>SECONDARY GAME IDEA</strong> (active)</summary><blockquote>
 		<strong>genre</strong>: <kbd>roguelike</kbd> <kbd>2d</kbd> <kbd>top-down</kbd><br>
-		<strong>inspiration</strong>: <kbd>Backpack Battles</kbd> <kbd>Noita</kbd><br>
+		<strong>inspiration</strong>: <kbd>Backpack Battles</kbd> <kbd>Noita</kbd> <kbd>Vampire Survivors</kbd><br>
 		<strong>idea</strong>: <kbd>projectile factory</kbd> GDD exists.. in my head.. not really.. need game designers<br>
 	</blockquote></details>
 	making prototypes on the way there, currently looking into replayability using ECS events ("onhit", "onkill", "onattack"...).<br>
@@ -59,9 +59,7 @@
 	🌕 already went through it<br>
 	🌗 working on it<br>
 	🌑 planning to look into it<br><br>
-	currently reconsidering life choices (taking a break)<br>
-	vibe coding withdrawal is harder than i thought.<br>
-	maybe its just withdrawal from AuDHD frenzy mixed in with burnout<br><br>
+	currently reconsidering life choices (taking a break and finishing whats incomplete)<br>
 	<details><summary><strong>engine/framework/graphics-library</strong></summary><blockquote>
 		🌕 Unity, HTML/JS (2d rendering context), Unreal, Godot, Monogame, Raylib, Bevy, SDL, OpenGL (OpenGL-ES, WebGL), Roblox Studio<br>
 		🌕 SDL2<br>
@@ -178,6 +176,7 @@
 		🌕 gpt (browser), gemini (browser), gemini cli (decent amount of time until nerfed), cursor (barely tried), claude (barely tried)<br>
 		🌕 local models: qwen coder, gemma. using: ollama, aider, LM studio, roocode - not enough VRAM and RAM for it to be smart enough<br>
 		🌗 Codex plus: GPT6 Sol<br>
+		🌗 Antigravity/Gemini plus (student plan)<br>
 		secret AI opinion: i believe its extremely powerful, but using it correctly is difficult, using it incorrectly can cause serious issues<br>AI is what made me realize the importance of technical debt<br>
 	</blockquote></details>
 </blockquote></details>
@@ -191,5 +190,5 @@
 	personal info: <kbd>sold</kbd><br>
 	if you got this far, DM me the word "frog" on discord :)<br>
 </blockquote></details>
-progress updated: <strong>December 17, 2026</strong><br>
+progress updated: <strong>December 30, 2026</strong><br>
 discord: <strong>pyroxdd</strong>
