@@ -8,7 +8,7 @@
 		<strong>inspiration</strong>: <kbd>Mindustry</kbd> <kbd>Terraria</kbd> <kbd>SS14 - Frontier</kbd> <kbd>Space Engineers</kbd> <kbd>Minecraft</kbd> <kbd>Rust</kbd> <kbd>Devast.io</kbd><br>
 		<strong>idea</strong>: <kbd>nested dynamic tilemaps</kbd> still idea phase, GDD exists.. in my head<br>
 	</blockquote></details>
-	<details><summary><strong>SECONDARY GAME IDEA</strong> (active)</summary><blockquote>
+	<details><summary><strong>SECONDARY GAME IDEA</strong> (also paused)</summary><blockquote>
 		<strong>genre</strong>: <kbd>roguelike</kbd> <kbd>2d</kbd> <kbd>top-down</kbd><br>
 		<strong>inspiration</strong>: <kbd>Backpack Battles</kbd> <kbd>Noita</kbd> <kbd>Vampire Survivors</kbd><br>
 		<strong>idea</strong>: <kbd>projectile factory</kbd> GDD exists.. in my head.. not really.. need game designers<br>
